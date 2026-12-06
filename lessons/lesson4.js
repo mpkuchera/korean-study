@@ -593,7 +593,7 @@ addLesson({
     },
     {
       title: 'Native Korean numbers (tap 🔊 to hear the counting form)',
-      html: `<div class="vocab-grid">${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20].map(n => `<div class="num-card"><span class="num-digit">${n}</span>
+      html: `<div class="vocab-grid">${[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 30, 40, 50, 60, 70, 80, 90].map(n => `<div class="num-card"><span class="num-digit">${n}</span>
         <span class="num-ko">${nativeFull(n)}</span><span class="num-rom reveal-on-tap" onclick="this.classList.toggle('shown')">${nativeCounting(n)} 명</span>${speakBtn(nativeCounting(n) + ' 명')}</div>`).join('')}</div>`,
     },
     {
